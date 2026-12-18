@@ -1,0 +1,5 @@
+step,rows_before,rows_after
+drop_full_duplicates,194,194
+drop_duplicate_id,194,194
+drop_missing_critical,194,194
+drop_invalid_values,194,194
